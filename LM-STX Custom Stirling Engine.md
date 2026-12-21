@@ -1219,3 +1219,4 @@ BATTERY BUFFER / FOUR ELECTRIC MOTORS → WHEELS → REGENERATIVE RECOVERY.**
 With parallel photovoltaic charging, thermal replenishment, heat recovery, and controlled cooling.
 
 **LUMENS MOTION 6.1 — ONE INTEGRATED THERMAL-ELECTRIC POWERTRAIN.**
+see legal page Conceptual Development.md
