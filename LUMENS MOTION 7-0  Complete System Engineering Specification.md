@@ -36,7 +36,7 @@ The 6.1 development program must establish whether the proposed architecture can
 
 No range, efficiency, power, or battery-life claim is considered demonstrated until supported by calculations and appropriate testing.
 
-## 2. Established Lumens Motion 6.1 Design Baseline
+## 2. Established Lumens Motion 7.0 Design Baseline
 
 The following values are retained as existing design targets for engineering evaluation.
 
