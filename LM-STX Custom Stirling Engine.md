@@ -1220,3 +1220,4 @@ With parallel photovoltaic charging, thermal replenishment, heat recovery, and c
 
 **LUMENS MOTION 6.1 — ONE INTEGRATED THERMAL-ELECTRIC POWERTRAIN.**
 see legal page Conceptual Development.md
+Development of Lumens Motion has been supported by AI-assisted research, analysis, brainstorming, engineering exploration, technical organization, drafting, visualization, and iterative design review. AI systems, including OpenAI's ChatGPT
