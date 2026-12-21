@@ -11,6 +11,21 @@
 **Primary Thermal Generator:** LM-STX Sealed-Helium Free-Piston Stirling Engine  
 **Supervisory Controller:** EL-60
 
+Introduction — LUMENS MOTION 7.0
+A Hybrid Solar-Thermal Battery: Converting Heat into Motion
+Lumens Motion is an early-stage engineering concept for a hybrid solar-thermal-electric vehicle that explores a different way of storing and using energy. Instead of depending entirely on a conventional battery, the proposed system combines solar energy collection, thermal energy storage, a Stirling engine, and electrical battery storage to provide power for vehicle propulsion. Its central idea is to capture energy from the Sun, preserve a portion of that energy as heat, and later convert the stored heat into electricity that can help drive the vehicle.
+
+The process begins with a solar collection system that gathers sunlight and directs energy into two possible pathways: photovoltaic panels convert sunlight directly into electricity, while a solar-thermal receiver captures heat and transfers it into an insulated thermal storage unit. This creates a thermal energy reserve that can be used even when sunlight is no longer available. Unlike a conventional electrical battery, which stores energy electrochemically, this part of the system stores energy as heat.
+
+When additional electrical power is needed, the LM-STX sealed-helium free-piston Stirling engine uses the stored heat to create a temperature difference between its hot and cold sides. This temperature difference causes the sealed helium working gas to expand and contract, producing controlled reciprocating piston movement. That mechanical movement drives a linear alternator, which converts the motion into electricity. In simple terms, the system follows a thermal-to-kinetic-to-electrical process: stored heat produces mechanical motion, and mechanical motion produces electrical power.
+
+The electrical battery works alongside the thermal generator rather than being replaced by it. It stores electricity for acceleration, high-demand situations, and periods when the generator cannot supply enough power. Electricity from the Stirling generator and solar photovoltaic system can also contribute to the vehicle's electrical supply and battery charging when conditions permit. Four electric traction motors then use the available electricity to propel the vehicle, while regenerative braking can recover a portion of the energy normally lost during deceleration.
+
+The proposed architecture also explores recovering otherwise wasted heat through an ATEG system and investigating an additional cooling approach through LM-H2C. An EL-60 supervisory controller is intended to coordinate solar collection, thermal storage, generator output, battery operation, cooling, and propulsion so that each subsystem operates within its engineering limits.
+
+The central concept behind Lumens Motion 7.0 is to combine two forms of energy storage — thermal and electrical — into one coordinated vehicle powertrain. Solar energy is collected and stored, heat is converted into mechanical motion, mechanical motion becomes electricity, and electricity drives the wheels. The objective is to investigate whether this combination can extend electric-vehicle operating range, reduce dependence on battery discharge alone, and provide a practical alternative approach to hybrid vehicle energy management.
+
+Lumens Motion 7.0 remains a conceptual engineering and prototype-development project. Its proposed efficiencies, range, thermal storage performance, and generator output must be established through thermodynamic calculations, component testing, and physical prototype validation.
 ---
 
 # PROGRAM OVERVIEW
