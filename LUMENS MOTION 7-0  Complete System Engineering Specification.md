@@ -1747,3 +1747,5 @@ The original performance targets remain part of the development program. They wi
 
 ### LUMENS MOTION
 **Engineering Completion — Version 6.1**
+
+Development of Lumens Motion has been supported by AI-assisted research, analysis, brainstorming, engineering exploration, technical organization, drafting, visualization, and iterative design review. AI systems, including OpenAI's ChatGPT AND Eric Lindau
