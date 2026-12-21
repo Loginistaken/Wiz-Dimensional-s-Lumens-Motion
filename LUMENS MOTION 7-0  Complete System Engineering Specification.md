@@ -2,7 +2,7 @@
 ## Complete System Engineering Specification
 ### Integrated Vehicle Architecture, Thermal-Electric Powertrain, Energy Management, Control Systems, Structural Engineering, and Prototype Development
 
-**Development Version:** 6.1  
+**Development Version:** 7.0  
 **Program:** Lumens Motion  
 **Document Classification:** Conceptual Engineering and Prototype Development Specification  
 **Development Objective:** Engineering Completion  
@@ -17,9 +17,9 @@
 
 ## 1. Purpose and Engineering Direction
 
-Lumens Motion 6.1 represents the engineering-completion phase of the Lumens Motion vehicle architecture.
+Lumens Motion 7 represents the engineering-completion phase of the Lumens Motion vehicle architecture.
 
-The objective of Version 6.1 is not to introduce another cycle of performance upgrades, increase the vehicle's claimed range, or add components without establishing their engineering purpose. Instead, this version consolidates the existing design into a technically coherent system with defined interfaces, energy pathways, component requirements, operating limits, control responsibilities, and a realistic route toward physical prototyping.
+The objective of Version 7 is not to introduce another cycle of performance upgrades, increase the vehicle's claimed range, or add components without establishing their engineering purpose. Instead, this version consolidates the existing design into a technically coherent system with defined interfaces, energy pathways, component requirements, operating limits, control responsibilities, and a realistic route toward physical prototyping.
 
 Lumens Motion is designed around an electric propulsion system supported by an integrated thermal-electric energy architecture. Rather than relying exclusively on conventional battery storage, the proposed vehicle combines solar collection, thermal energy storage, a sealed-helium Stirling conversion system, electrical energy storage, regenerative braking, and supplementary heat recovery.
 
@@ -88,7 +88,7 @@ A valid range prediction must account for the total energy available to the vehi
 
 ## 1.1 Integrated System Architecture
 
-The first requirement of Lumens Motion 6.1 is a complete system-level engineering definition.
+The first requirement of Lumens Motion 7.0 is a complete system-level engineering definition.
 
 The vehicle must be treated as one integrated energy-conversion and propulsion system rather than a collection of independent inventions.
 
@@ -226,7 +226,7 @@ The completion of Upgrade 1 requires:
 
 ---
 
-# UPGRADE 2 — LM-STX 6.1 ENGINE ENGINEERING
+# UPGRADE 2 — LM-STX 7.0 ENGINE ENGINEERING
 
 ## 2.1 Engine Purpose
 
